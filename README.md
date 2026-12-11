@@ -57,12 +57,7 @@ Admins can:
 - View click analytics
 - Manage user reports and feedback
 
-### Live Demo
 
-
-🌍 Live Site:  https://link-portal.onrender.com
-🔐 Admin:      https://link-portal.onrender.com/secret-admin-portal/
-✨ Features
 Public Portal
 ✅ Homepage with search, filters, featured links
 ✅ Category-based filtering
